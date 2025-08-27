@@ -1,0 +1,30 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+    background-color: rgba(128, 128, 128, 0.723);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+*::before, *, *::after{
+    box-sizing: inherit;
+}
+
+.card{
+    text-align: center;
+    width: 25%;
+    height: 100%;
+    overflow: scroll;
+}
+
+#gallery{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
